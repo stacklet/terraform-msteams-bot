@@ -7,8 +7,8 @@ This Terraform module creates the Azure infrastructure required for Stacklet's T
 The identity which deploys this infrastructure will require permissions for:
 
 **Azure AD (Microsoft Entra ID):**
-- **Application Administrator** role (recommended)
-- Or **Global Administrator** (if Application Administrator is not available)
+- **Privileged Role Administrator** role (recommended), required to grant Microsoft Graph application roles
+- Or **Global Administrator** (if Privileged Role Administrator is not available)
 
 **Azure RBAC:**
 - **User Access Administrator** + **Contributor** roles on the target subscription
@@ -45,7 +45,7 @@ Admin consent is automatically granted during deployment (no manual step require
 ## Troubleshooting
 
 ### Permission Denied Errors
-- Verify you have **Application Administrator** (or **Global Administrator**) role in Azure AD
+- Verify you have **Privileged Role Administrator** (or **Global Administrator**) role in Azure AD
 - Confirm you have **User Access Administrator** + **Contributor** (or **Owner**) roles in Azure
 - Check that you're authenticated with `az login`
 
