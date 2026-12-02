@@ -1,0 +1,10 @@
+[tools]
+just = "1.59.0"
+prek = "0.5.10"
+terraform = "1.16.5"
+terraform-docs = "0.25.1"
+tflint = "0.66.0"
+
+[settings]
+lockfile = true
+lockfile_platforms = ["linux-x64", "linux-arm64", "macos-x64", "macos-arm64"]
